@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalLoop | Padmashree Syndicate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page-container">
+
+        <!-- Left section -->
+        <div class="welcome-section">
+
+            <div class="brand">
+                <div class="brand-logo">PS</div>
+
+                <div>
+                    <h2>Padmashree Syndicate</h2>
+                    <p>SUITING & SHIRTING FABRICS</p>
+                </div>
+            </div>
+
+            <div class="welcome-content">
+                <p class="small-heading">WELCOME TO LOCALLOOP</p>
+
+                <h1>Where fabric meets <em>craft.</em></h1>
+
+                <p class="small-heading">WELCOME TO LOCALLOOP</p>
+
+                <p class="welcome-description">
+                    A legacy in fabrics. A standard in quality.
+                    Suiting. Shirting. Since 1997
+                </p>
+
+                <div class="fabric-decoration">
+                    <div class="fabric-line line-one"></div>
+                    <div class="fabric-line line-two"></div>
+                    <div class="fabric-line line-three"></div>
+                    <div class="fabric-line line-four"></div>
+                </div>
+            </div>
+
+            <p class="left-footer">
+                QUALITY FABRICS. TIMELESS CHOICES.
+            </p>
+
+        </div>
+
+
+        <!-- Right section -->
+        <div class="login-section">
+
+            <div class="login-card">
+
+                <p class="small-heading">YOUR SPACE AWAITS</p>
+
+                <h1 id="login-heading">Welcome back.</h1>
+
+                <p class="login-description" id="login-description">
+                    Sign in to continue to your customer account.
+                </p>
+
+
+                <!-- Portal selection -->
+                <div class="portal-selection">
+
+                    <button type="button"
+                            id="customer-btn"
+                            class="portal-btn active">
+                        Customer
+                    </button>
+
+                    <button type="button"
+                            id="owner-btn"
+                            class="portal-btn">
+                        Shop Owner
+                    </button>
+
+                </div>
+
+
+                <!-- Customer login form -->
+                <form id="customer-form">
+
+                    <input type="hidden" name="portal" value="customer">
+
+                    <div class="form-group">
+
+                        <label for="customer-username">Username</label>
+
+                        <input type="text"
+                               id="customer-username"
+                               name="username"
+                               placeholder="Enter your username"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customer-password">Password</label>
+
+                        <div class="password-container">
+
+                            <input type="password"
+                                   id="customer-password"
+                                   name="password"
+                                   placeholder="Enter your password"
+                                   required>
+
+                            <button type="button"
+                                    class="show-password"
+                                    data-target="customer-password">
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <button type="submit" class="login-btn">
+                        Sign In
+                    </button>
+
+                    <p id="customer-message" class="form-message"></p>
+
+                    <p class="register-text">
+                        New here? Customer registration will be available soon.
+                    </p>
+
+                </form>
+
+
+                <!-- Owner login form -->
+                <form id="owner-form" hidden>
+
+                    <input type="hidden" name="portal" value="owner">
+
+                    <div class="form-group">
+
+                        <label for="owner-username">Owner Username</label>
+
+                        <input type="text"
+                               id="owner-username"
+                               name="username"
+                               placeholder="Enter owner username"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="owner-password">Password</label>
+
+                        <div class="password-container">
+
+                            <input type="password"
+                                   id="owner-password"
+                                   name="password"
+                                   placeholder="Enter your password"
+                                   required>
+
+                            <button type="button"
+                                    class="show-password"
+                                    data-target="owner-password">
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <button type="submit" class="login-btn">
+                        Sign In as Owner
+                    </button>
+
+                    <p id="owner-message" class="form-message"></p>
+
+                    <p class="register-text">
+                        Owner access is restricted.
+                    </p>
+
+                </form>
+
+            </div>
+
+            <p class="right-footer">
+                © 2026 Padmashree Syndicate
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
