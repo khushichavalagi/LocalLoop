@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padmashree Syndicate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="main-header">
+    <h1>Padmashree Syndicate</h1>
+    <p>LocalLoop Marketplace</p>
+</header>
+
+<nav>
+    <a onclick="showPage('explore')">Explore Products</a> |
+    <a onclick="showPage('cart')">Go to Cart</a> |
+    <a onclick="showPage('orders')">My Orders</a> |
+    <span id="navUser"></span>
+    <a onclick="logout()">Logout</a>
+</nav>
+
+<main>
+
+<!-- ================= EXPLORE PAGE ================= -->
+<section id="explorePage" class="card">
+    <h2>Explore Products</h2>
+    <div id="productList">Loading products...</div>
+</section>
+
+<!-- ================= CART PAGE ================= -->
+<section id="cartPage" class="card" style="display:none;">
+    <h2>Your Cart</h2>
+    <div id="cartList">Loading cart...</div>
+    <button id="placeOrderBtn" onclick="placeOrder()">Place Order</button>
+</section>
+
+<!-- ================= ORDERS PAGE ================= -->
+<section id="ordersPage" class="card" style="display:none;">
+    <h2>My Orders</h2>
+    <div id="orderList">Loading orders...</div>
+</section>
+
+</main>
+
+<div id="toast"></div>
+
+<footer>
+    <p>Padmashree Syndicate<br>Add to Cart Microproject</p>
+</footer>
+
+<script src="js/explore.js"></script>
+
+</body>
+</html>

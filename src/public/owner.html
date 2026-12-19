@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padmashree Syndicate — Owner</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="main-header">
+    <h1>Padmashree Syndicate</h1>
+    <p>Shop Owner Dashboard</p>
+</header>
+
+<nav>
+    <span id="navUser"></span>
+    <a onclick="logout()">Logout</a>
+</nav>
+
+<main>
+
+<section class="card">
+    <h2>Add Merchandise</h2>
+    <form id="productForm">
+        <label>Name<br>
+            <input type="text" id="p-name" required>
+        </label><br><br>
+
+        <label>Category<br>
+            <input type="text" id="p-category" list="categoryList" placeholder="Shirt, Pant, or a new one" required>
+            <datalist id="categoryList"></datalist>
+        </label><br><br>
+
+        <label>Price (&#8377; per meter)<br>
+            <input type="number" id="p-price" min="0" step="0.01" required>
+        </label><br><br>
+
+        <label>Stock (meters)<br>
+            <input type="number" id="p-stock" min="0" step="1" value="0" required>
+        </label><br><br>
+
+        <label>Image filename<br>
+            <input type="text" id="p-image" placeholder="e.g. shirt1_210.jpeg">
+        </label><br>
+        <small>Add the actual image file into the server's images folder with this exact name.</small><br><br>
+
+        <button type="submit">Save Product</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<section class="card">
+    <h2>Current Catalogue</h2>
+    <div id="productList">Loading products...</div>
+</section>
+
+</main>
+
+<footer>
+    <p>Padmashree Syndicate<br>Add to Cart Microproject</p>
+</footer>
+
+<script src="js/owner.js"></script>
+
+</body>
+</html>

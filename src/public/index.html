@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalLoop - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/login.js" defer></script>
+</head>
+
+<body>
+
+    <h1>LocalLoop</h1>
+    <h2>Padmashree Syndicate - Suiting and Shirting Fabrics</h2>
+
+    <div class="container">
+
+        <!-- LOGIN SECTION -->
+        <div id="loginBox">
+
+            <h2>Login</h2>
+
+            <div class="roles">
+                <button type="button" class="role active"
+                    data-role="CUSTOMER">Customer</button>
+
+                <button type="button" class="role"
+                    data-role="OWNER">Shop Owner</button>
+            </div>
+
+            <form id="loginForm">
+
+                <label>Username or Email</label>
+                <input type="text" id="identifier"
+                    placeholder="Enter username or email" required>
+
+                <label>Password</label>
+                <div class="password-row">
+                    <input type="password" id="password"
+                        placeholder="Enter password" required>
+                    <button type="button" id="showPassword">Show</button>
+                </div>
+
+                <p id="loginMessage" class="message"></p>
+
+                <button type="submit" class="main-btn">Login</button>
+
+            </form>
+
+            <p id="registerLink">
+                New customer?
+                <a href="#" id="showRegister">Register here</a>
+            </p>
+
+        </div>
+
+        <!-- CUSTOMER REGISTRATION SECTION -->
+        <div id="registerBox" class="hidden">
+
+            <h2>Customer Registration</h2>
+
+            <form id="registerForm">
+
+                <label>Username</label>
+                <input type="text" id="newUsername"
+                    placeholder="Enter username" required minlength="3">
+
+                <label>Email</label>
+                <input type="email" id="newEmail"
+                    placeholder="Enter email" required>
+
+                    <label>Phone Number</label>
+<input type="tel" id="newPhone"
+       placeholder="Enter phone number"
+       pattern="[0-9]{10}"
+       maxlength="10" required>
+
+                <label>Password</label>
+                <input type="password" id="newPassword"
+                    placeholder="Enter password" required minlength="8">
+
+                <p id="registerMessage" class="message"></p>
+
+                <button type="submit" class="main-btn">
+                    Register
+                </button>
+
+            </form>
+
+            <p>
+                Already registered?
+                <a href="#" id="showLogin">Login here</a>
+            </p>
+
+        </div>
+
+        <!-- OWNER DASHBOARD PLACEHOLDER (no owner module built yet) -->
+        <div id="dashboardBox" class="hidden">
+
+            <h2 id="welcomeTitle">Welcome</h2>
+
+            <p id="roleText"></p>
+
+            <div id="dashboardContent"></div>
+
+            <button type="button" id="logoutButton"
+                class="main-btn">Logout</button>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Padmashree Syndicate
+    </footer>
+
+</body>
+</html>
